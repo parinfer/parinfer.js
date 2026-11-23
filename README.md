@@ -221,10 +221,10 @@ implementation to the languages required by the plugin
 APIs of most major text editors.  All language ports pass the same
 comprehensive test suite to help ensure consistent behavior.
 
-| implemented in | link               | relevant editor          |
+| implemented in | link               | editor integrations      |
 |:---------------|:-------------------|:-------------------------|
 | JavaScript     | parinfer.js (here) | Atom, VSCode, LightTable |
-| C++            | [cpparinfer]       |                          |
+| C++            | [cpparinfer]       | Custom editors (piece table, edit operations, and example editor) |
 | Rust           | [parinfer-rust]    | Vim                      |
 | Python         | [parinfer.py]      | Sublime Text             |
 | Kotlin (JVM)   | [parinfer-jvm]     | Cursive IDE, Nightcode   |
